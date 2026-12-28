@@ -1,0 +1,72 @@
+[
+  {
+    "id": "A001",
+    "customer_id": "C001",
+    "appliance": "Washing machine",
+    "time_slot": "10:00-12:00",
+    "technician_id": "T001"
+  },
+  {
+    "id": "A002",
+    "customer_id": "C002",
+    "appliance": "Refrigerator",
+    "time_slot": "10:00-12:00",
+    "technician_id": "T002"
+  },
+  {
+    "id": "A003",
+    "customer_id": "C003",
+    "appliance": "Air conditioner",
+    "time_slot": "10:00-12:00",
+    "technician_id": "T003"
+  },
+  {
+    "id": "A004",
+    "customer_id": "C004",
+    "appliance": "Washing machine",
+    "time_slot": "12:00-14:00",
+    "technician_id": "T001"
+  },
+  {
+    "id": "A005",
+    "customer_id": "C005",
+    "appliance": "Microwave",
+    "time_slot": "12:00-14:00",
+    "technician_id": "T002"
+  },
+  {
+    "id": "A006",
+    "customer_id": "C006",
+    "appliance": "Water heater",
+    "time_slot": "14:00-16:00",
+    "technician_id": "T001"
+  },
+  {
+    "id": "A007",
+    "customer_id": "C007",
+    "appliance": "Refrigerator",
+    "time_slot": "14:00-16:00",
+    "technician_id": "T003"
+  },
+  {
+    "id": "A008",
+    "customer_id": "C008",
+    "appliance": "Washing machine",
+    "time_slot": "14:00-16:00",
+    "technician_id": "T002"
+  },
+  {
+    "id": "A009",
+    "customer_id": "C009",
+    "appliance": "Air conditioner",
+    "time_slot": "16:00-18:00",
+    "technician_id": "T001"
+  },
+  {
+    "id": "A010",
+    "customer_id": "C010",
+    "appliance": "Television",
+    "time_slot": "16:00-18:00",
+    "technician_id": "T003"
+  }
+]

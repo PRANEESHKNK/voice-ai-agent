@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PRICE-01",
+    "appliance": "any",
+    "service": "Visit and inspection charge",
+    "min_price": 299,
+    "max_price": 299,
+    "match_terms": [
+      "visit charge",
+      "visiting charge",
+      "inspection",
+      "inspection charge",
+      "visit fee",
+      "service charge",
+      "technician visit",
+      "विज़िट चार्ज",
+      "जांच"
+    ]
+  },
+  {
+    "id": "PRICE-02",
+    "appliance": "washing machine",
+    "service": "Drain pump cleaning",
+    "min_price": 499,
+    "max_price": 699,
+    "match_terms": [
+      "drain pump",
+      "drain pump cleaning",
+      "drain cleaning",
+      "drainage",
+      "ड्रेन पंप"
+    ]
+  },
+  {
+    "id": "PRICE-03",
+    "appliance": "washing machine",
+    "service": "Drum belt replacement",
+    "min_price": 899,
+    "max_price": 1199,
+    "match_terms": [
+      "belt",
+      "drum belt",
+      "बेल्ट"
+    ]
+  },
+  {
+    "id": "PRICE-04",
+    "appliance": "refrigerator",
+    "service": "Gas refill",
+    "min_price": 1800,
+    "max_price": 2400,
+    "match_terms": [
+      "gas refill",
+      "gas filling",
+      "refrigerant",
+      "गैस भर",
+      "गैस रिफिल"
+    ]
+  },
+  {
+    "id": "PRICE-05",
+    "appliance": "refrigerator",
+    "service": "Thermostat replacement",
+    "min_price": 950,
+    "max_price": 1300,
+    "match_terms": [
+      "thermostat",
+      "थर्मोस्टेट"
+    ]
+  },
+  {
+    "id": "PRICE-06",
+    "appliance": "air conditioner",
+    "service": "Standard AC service (cleaning)",
+    "min_price": 599,
+    "max_price": 599,
+    "match_terms": [
+      "ac service",
+      "ac servicing",
+      "ac cleaning",
+      "air conditioner service",
+      "एसी सर्विस"
+    ]
+  },
+  {
+    "id": "PRICE-07",
+    "appliance": "air conditioner",
+    "service": "Gas refill",
+    "min_price": 2200,
+    "max_price": 2800,
+    "match_terms": [
+      "gas refill",
+      "gas filling",
+      "refrigerant",
+      "गैस भर",
+      "गैस रिफिल"
+    ]
+  },
+  {
+    "id": "PRICE-08",
+    "appliance": "microwave",
+    "service": "Door switch replacement",
+    "min_price": 450,
+    "max_price": 650,
+    "match_terms": [
+      "door switch",
+      "डोर स्विच"
+    ]
+  },
+  {
+    "id": "PRICE-09",
+    "appliance": "water heater",
+    "service": "Heating element replacement",
+    "min_price": 850,
+    "max_price": 1250,
+    "match_terms": [
+      "heating element",
+      "element",
+      "एलिमेंट"
+    ]
+  }
+]

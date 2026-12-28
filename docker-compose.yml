@@ -1,0 +1,19 @@
+# Starts the two databases. The backend and frontend run directly on your machine.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: voice
+      POSTGRES_PASSWORD: voice
+      POSTGRES_DB: voice_agent
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/create_test_db.sql:/docker-entrypoint-initdb.d/create_test_db.sql:ro
+  mongo:
+    image: mongo:8
+    ports: ["27017:27017"]
+    volumes: ["mongodata:/data/db"]
+volumes:
+  pgdata:
+  mongodata:

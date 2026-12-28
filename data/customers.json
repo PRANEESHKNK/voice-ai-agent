@@ -1,0 +1,100 @@
+[
+  {
+    "id": "C001",
+    "name": "Asha Verma",
+    "phone": "+91-00000-00001",
+    "zone": "North",
+    "language": "English"
+  },
+  {
+    "id": "C002",
+    "name": "Rohit Mehta",
+    "phone": "+91-00000-00002",
+    "zone": "South",
+    "language": "English"
+  },
+  {
+    "id": "C003",
+    "name": "Meena Iyer",
+    "phone": "+91-00000-00003",
+    "zone": "East",
+    "language": "English"
+  },
+  {
+    "id": "C004",
+    "name": "Suresh Yadav",
+    "phone": "+91-00000-00004",
+    "zone": "North",
+    "language": "Hindi"
+  },
+  {
+    "id": "C005",
+    "name": "Farah Khan",
+    "phone": "+91-00000-00005",
+    "zone": "South",
+    "language": "English"
+  },
+  {
+    "id": "C006",
+    "name": "Vikram Singh",
+    "phone": "+91-00000-00006",
+    "zone": "North",
+    "language": "Hindi"
+  },
+  {
+    "id": "C007",
+    "name": "Lakshmi Nair",
+    "phone": "+91-00000-00007",
+    "zone": "East",
+    "language": "English"
+  },
+  {
+    "id": "C008",
+    "name": "Arjun Das",
+    "phone": "+91-00000-00008",
+    "zone": "South",
+    "language": "English"
+  },
+  {
+    "id": "C009",
+    "name": "Kavita Joshi",
+    "phone": "+91-00000-00009",
+    "zone": "North",
+    "language": "Hindi"
+  },
+  {
+    "id": "C010",
+    "name": "Daniel Thomas",
+    "phone": "+91-00000-00010",
+    "zone": "East",
+    "language": "English"
+  },
+  {
+    "id": "W001",
+    "name": "Pooja Bansal",
+    "phone": "+91-00000-00011",
+    "zone": "North",
+    "language": "Hindi"
+  },
+  {
+    "id": "W002",
+    "name": "Nikhil Shah",
+    "phone": "+91-00000-00012",
+    "zone": "South",
+    "language": "English"
+  },
+  {
+    "id": "W003",
+    "name": "Geeta Pillai",
+    "phone": "+91-00000-00013",
+    "zone": "East",
+    "language": "English"
+  },
+  {
+    "id": "W004",
+    "name": "Harish Reddy",
+    "phone": "+91-00000-00014",
+    "zone": "South",
+    "language": "English"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "customer_id": "W001",
+    "position": 1,
+    "appliance": "Refrigerator",
+    "acceptable_slots": [
+      "10:00-12:00",
+      "12:00-14:00"
+    ]
+  },
+  {
+    "customer_id": "W002",
+    "position": 2,
+    "appliance": "Washing machine",
+    "acceptable_slots": [
+      "14:00-16:00"
+    ]
+  },
+  {
+    "customer_id": "W003",
+    "position": 3,
+    "appliance": "Microwave",
+    "acceptable_slots": [
+      "10:00-12:00"
+    ]
+  },
+  {
+    "customer_id": "W004",
+    "position": 4,
+    "appliance": "Air conditioner",
+    "acceptable_slots": [
+      "12:00-14:00",
+      "14:00-16:00"
+    ]
+  }
+]

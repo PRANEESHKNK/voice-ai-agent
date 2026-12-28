@@ -1,0 +1,118 @@
+[
+  {
+    "id": "FAQ-01",
+    "topic": "hours",
+    "question": "What are your working hours?",
+    "question_hi": "आपके काम करने का समय क्या है?",
+    "answer": "Technicians visit between 10:00 AM and 6:00 PM, every day of the week.",
+    "answer_hi": "हमारे तकनीशियन हर दिन सुबह 10 बजे से शाम 6 बजे तक आते हैं।",
+    "also_asked": [
+      "Are you open on Sunday?",
+      "What time do you close?",
+      "When do you open?",
+      "आप कब खुलते हैं?"
+    ]
+  },
+  {
+    "id": "FAQ-02",
+    "topic": "hours",
+    "question": "Which time slots can I choose for a visit?",
+    "question_hi": "विज़िट के लिए कौन से टाइम स्लॉट मिल सकते हैं?",
+    "answer": "Visits are booked in two-hour slots: 10:00-12:00, 12:00-14:00, 14:00-16:00 and 16:00-18:00.",
+    "answer_hi": "विज़िट दो घंटे के स्लॉट में होती है: 10:00-12:00, 12:00-14:00, 14:00-16:00 और 16:00-18:00।",
+    "also_asked": [
+      "What slots are available?",
+      "कौन सा समय मिल सकता है?"
+    ]
+  },
+  {
+    "id": "FAQ-03",
+    "topic": "services",
+    "question": "Which appliances do you repair?",
+    "question_hi": "आप कौन से उपकरण ठीक करते हैं?",
+    "answer": "We repair washing machines, refrigerators, air conditioners, microwaves, water heaters and televisions.",
+    "answer_hi": "हम वॉशिंग मशीन, फ्रिज, एसी, माइक्रोवेव, गीज़र और टीवी ठीक करते हैं।",
+    "also_asked": [
+      "Do you repair fridges?",
+      "Do you repair TVs?",
+      "Do you repair ACs?",
+      "Do you repair microwaves and geysers?",
+      "Do you repair washing machines?"
+    ]
+  },
+  {
+    "id": "FAQ-04",
+    "topic": "services",
+    "question": "Do you use genuine spare parts?",
+    "question_hi": "क्या आप असली पुर्ज़े लगाते हैं?",
+    "answer": "Yes. We use manufacturer-approved spare parts and show you the part before fitting it.",
+    "answer_hi": "हाँ। हम कंपनी से मान्य पुर्ज़े लगाते हैं और लगाने से पहले आपको दिखाते हैं।",
+    "also_asked": []
+  },
+  {
+    "id": "FAQ-05",
+    "topic": "services",
+    "question": "Is there a warranty on the repair?",
+    "question_hi": "क्या मरम्मत पर वारंटी मिलती है?",
+    "answer": "Yes. Every repair carries a 30-day service warranty on the same fault.",
+    "answer_hi": "हाँ। हर मरम्मत पर उसी खराबी के लिए 30 दिन की सर्विस वारंटी मिलती है।",
+    "also_asked": [
+      "warranty kitna hai?",
+      "How long is the warranty?"
+    ]
+  },
+  {
+    "id": "FAQ-06",
+    "topic": "cancellation",
+    "question": "What is your cancellation policy?",
+    "question_hi": "कैंसल करने की नीति क्या है?",
+    "answer": "You can cancel free of charge at any time before the technician starts travelling to you.",
+    "answer_hi": "तकनीशियन के निकलने से पहले आप कभी भी बिना शुल्क के कैंसल कर सकते हैं।",
+    "also_asked": []
+  },
+  {
+    "id": "FAQ-07",
+    "topic": "rescheduling",
+    "question": "What is your rescheduling policy?",
+    "question_hi": "समय बदलने की नीति क्या है?",
+    "answer": "You can reschedule once free of charge, subject to an open slot. If none suits you, our staff will arrange another date.",
+    "answer_hi": "आप एक बार बिना शुल्क के समय बदल सकते हैं, अगर स्लॉट खाली हो। नहीं तो हमारी टीम दूसरी तारीख तय करेगी।",
+    "also_asked": []
+  },
+  {
+    "id": "FAQ-08",
+    "topic": "appointment",
+    "question": "Does someone need to be home during the visit?",
+    "question_hi": "क्या विज़िट के समय घर पर किसी का होना ज़रूरी है?",
+    "answer": "Yes. An adult must be home to give access to the appliance and approve the work.",
+    "answer_hi": "हाँ। उपकरण दिखाने और काम की मंज़ूरी देने के लिए घर पर एक वयस्क होना चाहिए।",
+    "also_asked": []
+  },
+  {
+    "id": "FAQ-09",
+    "topic": "appointment",
+    "question": "How should I prepare for the visit?",
+    "question_hi": "विज़िट से पहले क्या तैयारी करनी है?",
+    "answer": "Please keep the area around the appliance clear and keep the purchase bill ready if you have it.",
+    "answer_hi": "कृपया उपकरण के आसपास की जगह खाली रखें और बिल हो तो तैयार रखें।",
+    "also_asked": []
+  },
+  {
+    "id": "FAQ-10",
+    "topic": "appointment",
+    "question": "Will the technician call before arriving?",
+    "question_hi": "क्या तकनीशियन आने से पहले फोन करेगा?",
+    "answer": "Yes. The technician calls about 30 minutes before arriving.",
+    "answer_hi": "हाँ। तकनीशियन पहुँचने से लगभग 30 मिनट पहले फोन करता है।",
+    "also_asked": []
+  },
+  {
+    "id": "FAQ-11",
+    "topic": "payment",
+    "question": "How can I pay?",
+    "question_hi": "भुगतान कैसे कर सकते हैं?",
+    "answer": "You can pay by UPI, card or cash after the repair is finished.",
+    "answer_hi": "काम पूरा होने के बाद आप UPI, कार्ड या नकद से भुगतान कर सकते हैं।",
+    "also_asked": []
+  }
+]
